@@ -52,4 +52,4 @@ Bom para: projetos médios/grandes em que partes independentes podem rodar simul
 
 ## Licença
 
-Privado — uso interno.
+MIT.
