@@ -1,0 +1,40 @@
+# Segredos — NUNCA comitar
+.secrets/
+*.env
+!.env.example
+
+# Dependências
+node_modules/
+
+# Builds
+dist/
+build/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Claude / planning state
+.planning/
+.PROJECT_STATUS.json
+.PROJECT_STATUS
+
+# Secrets
+*.token
+*.key
+*.pem
+secrets/
